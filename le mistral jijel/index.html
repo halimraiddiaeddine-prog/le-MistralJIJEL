@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Mistral Jijel</title>
+<meta name="claude:search" content="Site vitrine en français du restaurant Le Mistral à Jijel. On y consulte le menu par catégorie, les horaires et les contacts, et on prépare une demande de réservation à envoyer par WhatsApp. Style rouge sur noir avec la façade en fond.">
+<meta name="description" content="Le Mistral, restaurant, coffee shop et pizzeria à Jijel. Menu, horaires et réservation.">
+<link rel="preload" href="assets/facade.jpg" as="image">
+<link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/animations.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="wrap">
+<a href="#accueil"><img src="assets/logo.png" alt="Le Mistral"></a>
+<nav class="nav"><a class="nav-menu" href="#carte">Menu</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a class="btn btn-sm" href="#reservation">Réserver</a></nav>
+</div></header>
+<main>
+<section id="accueil"><div class="bg"></div><div class="lights" aria-hidden="true"></div><div class="wrap hero-grid">
+<div class="hero-text"><p class="sub">Good vibes only</p>
+<h1>Le Mistral, votre table à Jijel</h1>
+<p>Restaurant, coffee shop et pizzeria, boulevard Zighout Youcef, plage Kotama.</p>
+<div class="cta"><a class="btn" href="#reservation">Réserver une table</a><a class="btn btn-ghost" href="tel:+213550161652">0550 16 16 52</a></div></div>
+<div class="arch"><img src="assets/facade.jpg" alt="Façade du restaurant Le Mistral le soir" width="870" height="848" fetchpriority="high"></div>
+</div></section>
+<section id="carte"><div class="wrap"><h2 class="title reveal">Notre carte</h2>
+<button class="btn" id="ouvrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><div class="chips"><a class="btn btn-ghost btn-sm" href="#entrees">Entrées</a><a class="btn btn-ghost btn-sm" href="#plats">Plats</a><a class="btn btn-ghost btn-sm" href="#pizzas">Pizzas</a><a class="btn btn-ghost btn-sm" href="#desserts">Desserts</a><a class="btn btn-ghost btn-sm" href="#boissons">Boissons</a></div><div class="cat" id="entrees"><h3>Entrées</h3><div class="grid"><article class="card"><div class="frame"><img src="assets/salade.jpg" alt="Salade de thon" width="640" height="480" loading="lazy" decoding="async"></div><h4>Salade de thon</h4></article></div></div><div class="cat" id="plats"><h3>Plats</h3><div class="grid"><article class="card"><div class="frame"><img src="assets/tagliatelles.jpg" alt="Tagliatelles Alfredo" width="640" height="480" loading="lazy" decoding="async"></div><h4>Tagliatelles Alfredo</h4></article><article class="card"><div class="frame"><img src="assets/roti.jpg" alt="Rôti de bœuf" width="640" height="480" loading="lazy" decoding="async"></div><h4>Rôti de bœuf</h4></article><article class="card"><div class="frame"><img src="assets/brochette.jpg" alt="Brochette de marlin à l’espagnole" width="640" height="480" loading="lazy" decoding="async"></div><h4>Brochette de marlin à l’espagnole</h4></article><article class="card"><div class="frame"><img src="assets/cordon.jpg" alt="Cordon bleu" width="640" height="480" loading="lazy" decoding="async"></div><h4>Cordon bleu</h4></article></div></div><div class="cat" id="pizzas"><h3>Pizzas</h3><p class="empty">Bientôt en ligne. Appelez-nous pour connaître les choix du moment.</p></div><div class="cat" id="desserts"><h3>Desserts</h3><p class="empty">Bientôt en ligne. Appelez-nous pour connaître les choix du moment.</p></div><div class="cat" id="boissons"><h3>Boissons</h3><p class="empty">Bientôt en ligne. Appelez-nous pour connaître les choix du moment.</p></div></div></div></section>
+<section id="apropos"><div class="wrap"><h2 class="title reveal">Restaurant, café et pizzeria</h2>
+<p class="lead">Le Mistral vous accueille sur le boulevard Zighout Youcef, à la plage Kotama, pour un repas, une pizza ou un café.</p>
+</div></section>
+<section id="reservation"><div class="wrap box">
+<div><h2 class="reveal">Réservez votre table</h2>
+<p class="lead">Remplissez le formulaire, puis envoyez le message sur WhatsApp. La réservation est confirmée seulement après la réponse du restaurant.</p>
+<p>Ou par téléphone : <strong>0550 16 16 52</strong> / <strong>0551 15 63 10</strong></p>
+<noscript><p>Pour réserver, merci de nous appeler.</p></noscript></div>
+<div><form id="form" hidden novalidate>
+<label>Votre nom<input id="nom" autocomplete="name"></label>
+<div class="row"><label>Date<input id="date" type="date"></label><label>Heure<input id="heure" type="time"></label></div>
+<label>Nombre de personnes<select id="nb"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8 ou plus</option></select></label>
+<p class="error" id="erreur" role="alert"></p>
+<button class="btn" type="submit">Préparer ma réservation</button>
+<div id="resultat" hidden><p class="msg" id="message"></p><a class="btn" id="wa" target="_blank" rel="noopener">Envoyer sur WhatsApp</a></div>
+</form></div></div></section>
+<section id="contact"><div class="wrap box">
+<div><h2 class="reveal">Venez nous voir</h2>
+<dl><dt>Adresse</dt><dd>N° 04, boulevard Zighout Youcef, plage Kotama, Jijel</dd>
+<dt>Téléphone</dt><dd>0550 16 16 52<br>0551 15 63 10</dd>
+<dt>Horaires</dt><dd>Samedi à jeudi : 11h30 – 22h30<br>Vendredi : 18h00 – 22h30</dd></dl></div>
+<div class="cta"><a class="btn social" target="_blank" rel="noopener" aria-label="Itinéraire" title="Itinéraire" href="https://www.google.com/maps/search/?api=1&query=Le+Mistral+boulevard+Zighout+Youcef+Jijel"><img src="assets/location-dot.svg" alt=""></a><a class="btn social" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" href="https://www.instagram.com/lemistralrestaurant.dz/"><img src="assets/instagram.svg" alt=""></a><a class="btn social" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" href="https://www.facebook.com/p/Le-Mistral-100081577747856/"><img src="assets/facebook.svg" alt=""></a></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">© 2026 Le Mistral · Jijel</div></footer>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+</body></html>
